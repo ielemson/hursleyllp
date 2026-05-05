@@ -297,7 +297,7 @@
                     <hr class="space space-30" />
                     <ul class="fa-ul text-s ul-squares">
                         <li>London, United Kingdom</li>
-                        <li>info@hursleyhospitality.com</li>
+                        <li>info@hursleyllp.co.uk</li>
                         <li>+44 (0) XXX XXX XXXX</li>
                     </ul>
                 </div>

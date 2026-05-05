@@ -7,7 +7,7 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <title>Contact | Hursley Hospitality</title>
 
 <meta name="description" content="Hursley Hospitality delivers strategic hospitality investment, development partnerships, and advisory services across high-value hotel and real estate assets.">
@@ -280,7 +280,7 @@
                 <hr class="space space-30" />
                 <ul class="fa-ul text-s ul-squares">
                     <li>London, United Kingdom</li>
-                    <li>info@hursleyhospitality.com</li>
+                    <li>info@hursleyllp.co.uk</li>
                     <li>+44 (0) XXX XXX XXXX</li>
                 </ul>
             </div>
