@@ -26,9 +26,6 @@
         </a>
         <ul class="dropdown-menu multi-level">
             <li><a href="{{ route("about") }}">Company</a></li>
-            <li><a href="history.html">Approach</a></li>
-            <li><a href="partners.html">Partners</a></li>
-            <li><a href="team.html">Team</a></li>
         </ul>
     </li>
 
