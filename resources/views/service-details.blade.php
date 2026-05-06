@@ -5,22 +5,42 @@
 <!--<![endif]-->
 
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Construction | Home | Lightwire</title>
-    <meta name="description" content="Multipurpose HTML template.">
-    <link rel="stylesheet" href="{{ asset('assets/scripts/bootstrap/css/bootstrap.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/style.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/content-box.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/scripts/flexslider/flexslider.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/scripts/magnific-popup.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/animations.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/components.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/scripts/php/contact-form.css') }}">
-    <link rel="stylesheet" href="{{ asset('assets/css/skin.css') }}">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
-    <link rel="icon" href="{{ asset('assets/images/favicon.png') }}" type="image/png">
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+ <title> {{ $singleservice->title }}  | Hursley Hospitality</title>
+<meta name="description"
+content="Hursley Hospitality delivers strategic hospitality investment, development partnerships, and advisory services across high-value hotel and real estate assets.">
+<meta name="keywords"
+content="hospitality investment, hotel development, project financing, real estate investment, hospitality advisory, Hursley">
+<meta name="author" content="Hursley Hospitality">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/x-icon" href="{{ asset('assets/images/favicon.ico') }}">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ asset('assets/images/favicon-32x32.png') }}">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ asset('assets/images/favicon-16x16.png') }}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ asset('assets/images/favicon-180x180.png') }}">
+<link rel="canonical" href="https://hursleyllp.co.uk">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hursley Hospitality | Premium Hospitality Investment & Development">
+<meta property="og:description"
+content="Strategic investment, development partnerships, and advisory services in hospitality and real estate.">
+<meta property="og:url" content="https://yourdomain.com/">
+<meta property="og:site_name" content="Hursley Hospitality">
+<meta property="og:image" content="{{ asset('assets/images/logo.png') }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hursley Hospitality - Investment & Development">
+<link rel="stylesheet" href="{{ asset('assets/scripts/bootstrap/css/bootstrap.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/style.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/css/content-box.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/scripts/flexslider/flexslider.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/scripts/magnific-popup.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/css/animations.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/css/components.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/scripts/php/contact-form.css') }}">
+<link rel="stylesheet" href="{{ asset('assets/css/skin.css') }}">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+<link rel="icon" href="{{ asset('assets/images/favicon.ico') }}" type="image/png">
 </head>
 
 <body>

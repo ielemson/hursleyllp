@@ -37,6 +37,7 @@
     <link rel="stylesheet" href="{{ asset('assets/scripts/php/contact-form.css') }}">
     <link rel="stylesheet" href="{{ asset('assets/css/skin.css') }}">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="{{ asset('assets/images/favicon.ico') }}" type="image/png">
 </head>
 
 <body>
