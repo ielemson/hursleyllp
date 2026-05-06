@@ -1,23 +1,4 @@
-/*
--------------------------------------------------------------------
-Lightwire CSS Design
--------------------------------------------------------------------
 
-Table of contents
-
-1. Colors  [Row 30] 
-2. Custom classes [Row 226] 
-3. Layout and typography [Row 427] 
-4. Headers and menu [Row 524] 
-5. Titles [Row 724] 
-6. Footer [Row 809] 
-7. Components [Row 860] 
-8. Containers [Row 1526] 
-9. Mobile / responsive [Row 1701] 
-
--------------------------------------------------------------------
-
-*/
 
 @import url('https://fonts.googleapis.com/css?family=Coda|Rajdhani:400,500,600,700|Rubik:400,500');
 
@@ -3742,4 +3723,64 @@ RESPONSIVE
     .nav.inner.ms-rounded .maso-order {
         margin: 0 15px;
     }
+}
+
+/* =========================================
+   PARSLEY VALIDATION STYLING
+========================================= */
+
+.parsley-errors-list {
+    margin: 6px 0 0;
+    padding: 0;
+    list-style: none;
+    color: #dc3545;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.parsley-errors-list li {
+    margin-top: 4px;
+}
+
+/* Invalid Fields */
+input.parsley-error,
+textarea.parsley-error,
+select.parsley-error {
+    border-color: #dc3545 !important;
+    background-color: #fff5f5;
+    box-shadow: none;
+}
+
+/* Valid Fields */
+input.parsley-success,
+textarea.parsley-success,
+select.parsley-success {
+    border-color: #198754 !important;
+    background-color: #f6fff9;
+    box-shadow: none;
+}
+
+/* Focus State */
+input:focus.parsley-error,
+textarea:focus.parsley-error,
+select:focus.parsley-error {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.15);
+}
+
+input:focus.parsley-success,
+textarea:focus.parsley-success,
+select:focus.parsley-success {
+    border-color: #198754 !important;
+    box-shadow: 0 0 0 0.15rem rgba(25, 135, 84, 0.15);
+}
+
+/* Checkbox Errors */
+input[type="checkbox"].parsley-error + label {
+    color: #dc3545;
+}
+
+/* Optional Smooth Transition */
+.form-control {
+    transition: all 0.3s ease;
 }

@@ -12,24 +12,25 @@ use Illuminate\Support\Facades\Log;;
 class ContactController extends Controller
 {
 
-    public function submit(Request $request)
-    {
-        $validated = $request->validate([
-            'name'         => 'required|string|max:120',
-            'email'        => 'required|email|max:150',
-            'phone'        => 'required|string|max:30',
-            'company'      => 'nullable|string|max:120',
-            'subject'      => 'required|string|max:150',
-            'location'     => 'required|string|max:150',
-            'message_body' => 'required|string|max:5000',
-            'consent'      => 'required|accepted',
-        ]);
+   public function submit(Request $request)
+{
+    $validated = $request->validate([
+        'name'         => 'required|string|max:120',
+        'email'        => 'required|email|max:150',
+        'phone'        => 'required|string|max:30',
+        'company'      => 'nullable|string|max:120',
+        'subject'      => 'required|string|max:150',
+        'location'     => 'required|string|max:150',
+        'message_body' => 'required|string|max:5000',
+        'consent'      => 'required|accepted',
+    ]);
 
-        Mail::to('info@gngfinance.com')
-            ->send(new ContactMessageMail($validated));
+    Mail::to('info@hursleyllp.co.uk')
+        ->send(new ContactMessageMail($validated));
 
-        return redirect()
-            ->back()
-            ->with('success', 'Your enquiry has been submitted successfully. Our team will respond shortly.');
-    }
+    return response()->json([
+        'status' => true,
+        'message' => 'Your enquiry has been submitted successfully. Our team will respond shortly.'
+    ]);
+}
 }

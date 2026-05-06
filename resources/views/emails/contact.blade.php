@@ -1,119 +1,148 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <title>New Contact Enquiry</title>
 </head>
 
-<body style="margin:0;padding:0;background-color:#f4f6f9;font-family:Arial,Helvetica,sans-serif;">
+<body style="margin:0;padding:0;background:#eef2f7;font-family:Arial,Helvetica,sans-serif;color:#2c3e50;">
 
-    <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f4f6f9;padding:30px 0;">
+    <table width="100%" cellpadding="0" cellspacing="0" style="padding:40px 15px;background:#eef2f7;">
         <tr>
             <td align="center">
 
-                <!-- Main Container -->
-                <table width="600" cellpadding="0" cellspacing="0"
-                    style="background:#ffffff;border-radius:8px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+                <!-- Container -->
+                <table width="650" cellpadding="0" cellspacing="0"
+                    style="background:#ffffff;border-radius:10px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,0.08);">
 
                     <!-- Header -->
                     <tr>
-                        <td style="background:#0d2c4a;padding:25px;text-align:center;">
-                            <h2 style="color:#ffffff;margin:0;font-size:22px;letter-spacing:1px;">
+                        <td style="background:#0b1f36;padding:35px 40px;text-align:center;">
+
+                            <h1 style="margin:0;color:#ffffff;font-size:28px;font-weight:700;letter-spacing:1px;">
                                 GNG FINANCE
-                            </h2>
-                            <p style="color:#cbd6e2;margin:5px 0 0 0;font-size:13px;">
-                                Renewable Energy & Structured Finance Advisory
+                            </h1>
+
+                            <p style="margin:10px 0 0;color:#b8c7d9;font-size:14px;line-height:1.6;">
+                                Renewable Energy • Infrastructure • Structured Finance Advisory
                             </p>
+
                         </td>
                     </tr>
 
-                    <!-- Body -->
+                    <!-- Intro -->
                     <tr>
-                        <td style="padding:30px;">
+                        <td style="padding:40px 40px 20px;">
 
-                            <h3 style="margin-top:0;color:#0d2c4a;font-size:18px;">
+                            <h2 style="margin:0 0 10px;color:#0b1f36;font-size:22px;font-weight:700;">
                                 New Website Enquiry
-                            </h3>
+                            </h2>
 
-                            <p style="color:#6c757d;font-size:14px;margin-bottom:25px;">
-                                A new enquiry has been submitted via the GNG Finance website.
+                            <p style="margin:0;color:#6c757d;font-size:15px;line-height:1.7;">
+                                A new enquiry has been submitted through the GNG Finance website.
+                                The details of the prospective client are outlined below for review and follow-up.
                             </p>
 
-                            <!-- Details Table -->
-                            <table width="100%" cellpadding="8" cellspacing="0"
-                                style="border-collapse:collapse;font-size:14px;">
+                        </td>
+                    </tr>
+
+                    <!-- Contact Information -->
+                    <tr>
+                        <td style="padding:10px 40px 0;">
+
+                            <table width="100%" cellpadding="0" cellspacing="0"
+                                style="border-collapse:collapse;border:1px solid #e9ecef;">
 
                                 <tr>
-                                    <td style="background:#f8f9fa;font-weight:bold;width:150px;">
-                                        Name
+                                    <td colspan="2"
+                                        style="background:#f8fafc;padding:15px 20px;font-size:16px;font-weight:700;color:#0b1f36;border-bottom:1px solid #e9ecef;">
+                                        Contact Information
                                     </td>
-                                    <td style="background:#ffffff;">
+                                </tr>
+
+                                <tr>
+                                    <td width="180"
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;border-bottom:1px solid #eef2f7;">
+                                        Full Name
+                                    </td>
+                                    <td style="padding:14px 20px;border-bottom:1px solid #eef2f7;">
                                         {{ $data['name'] }}
                                     </td>
                                 </tr>
 
                                 <tr>
-                                    <td style="background:#f8f9fa;font-weight:bold;">
-                                        Email
+                                    <td
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;border-bottom:1px solid #eef2f7;">
+                                        Email Address
                                     </td>
-                                    <td>
+                                    <td style="padding:14px 20px;border-bottom:1px solid #eef2f7;">
                                         {{ $data['email'] }}
                                     </td>
                                 </tr>
 
                                 <tr>
-                                    <td style="background:#f8f9fa;font-weight:bold;">
-                                        Phone
+                                    <td
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;border-bottom:1px solid #eef2f7;">
+                                        Phone Number
                                     </td>
-                                    <td>
+                                    <td style="padding:14px 20px;border-bottom:1px solid #eef2f7;">
                                         {{ $data['phone'] }}
                                     </td>
                                 </tr>
 
                                 @if (!empty($data['company']))
-                                    <tr>
-                                        <td style="background:#f8f9fa;font-weight:bold;">
-                                            Company
-                                        </td>
-                                        <td>
-                                            {{ $data['company'] }}
-                                        </td>
-                                    </tr>
+                                <tr>
+                                    <td
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;border-bottom:1px solid #eef2f7;">
+                                        Company
+                                    </td>
+                                    <td style="padding:14px 20px;border-bottom:1px solid #eef2f7;">
+                                        {{ $data['company'] }}
+                                    </td>
+                                </tr>
                                 @endif
 
                                 <tr>
-                                    <td style="background:#f8f9fa;font-weight:bold;">
+                                    <td
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;border-bottom:1px solid #eef2f7;">
                                         Subject
                                     </td>
-                                    <td>
+                                    <td style="padding:14px 20px;border-bottom:1px solid #eef2f7;">
                                         {{ $data['subject'] }}
                                     </td>
                                 </tr>
 
                                 @if (!empty($data['location']))
-                                    <tr>
-                                        <td style="background:#f8f9fa;font-weight:bold;">
-                                            Location
-                                        </td>
-                                        <td>
-                                            {{ $data['location'] }}
-                                        </td>
-                                    </tr>
+                                <tr>
+                                    <td
+                                        style="padding:14px 20px;background:#f9fbfd;font-weight:600;">
+                                        Location
+                                    </td>
+                                    <td style="padding:14px 20px;">
+                                        {{ $data['location'] }}
+                                    </td>
+                                </tr>
                                 @endif
 
                             </table>
 
-                            <!-- Message Block -->
-                            <div style="margin-top:30px;">
-                                <h4 style="color:#0d2c4a;margin-bottom:10px;font-size:16px;">
-                                    Project Summary
-                                </h4>
+                        </td>
+                    </tr>
 
-                                <div
-                                    style="background:#f8f9fa;padding:15px;border-radius:6px;font-size:14px;line-height:1.6;color:#333;">
-                                    {!! nl2br(e($data['message_body'])) !!}
-                                </div>
+                    <!-- Message -->
+                    <tr>
+                        <td style="padding:30px 40px 40px;">
+
+                            <h3 style="margin:0 0 15px;color:#0b1f36;font-size:18px;">
+                                Project Summary / Enquiry Details
+                            </h3>
+
+                            <div
+                                style="background:#f8fafc;border-left:4px solid #0b1f36;padding:20px;border-radius:6px;color:#495057;font-size:15px;line-height:1.8;">
+
+                                {!! nl2br(e($data['message_body'])) !!}
+
                             </div>
 
                         </td>
@@ -121,16 +150,22 @@
 
                     <!-- Footer -->
                     <tr>
-                        <td style="background:#f4f6f9;padding:20px;text-align:center;font-size:12px;color:#6c757d;">
-                            <p style="margin:0;">
+                        <td style="background:#f7f9fc;padding:30px 40px;text-align:center;">
+
+                            <p style="margin:0;color:#0b1f36;font-size:15px;font-weight:700;">
                                 Green Energy Finance (UK) Ltd
                             </p>
-                            <p style="margin:5px 0 0 0;">
-                                Registered in Northern Ireland • Company No. NI620514
+
+                            <p style="margin:10px 0 0;color:#6c757d;font-size:13px;line-height:1.7;">
+                                Renewable Energy & Structured Finance Advisory
                             </p>
-                            <p style="margin:5px 0 0 0;">
-                                Unit 1 Abbey Building, Mallusk Enterprise Park, BT36 4GN, United Kingdom
+
+                            <p style="margin:10px 0 0;color:#6c757d;font-size:12px;line-height:1.8;">
+                                Registered in Northern Ireland • Company No. NI620514<br>
+                                Unit 1 Abbey Building, Mallusk Enterprise Park,<br>
+                                BT36 4GN, United Kingdom
                             </p>
+
                         </td>
                     </tr>
 

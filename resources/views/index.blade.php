@@ -298,7 +298,7 @@
                     <ul class="fa-ul text-s ul-squares">
                         <li>London, United Kingdom</li>
                         <li>info@hursleyllp.co.uk</li>
-                        <li>+44 (0) XXX XXX XXXX</li>
+                        <li>+44 7529 570545</li>
                     </ul>
                 </div>
 
